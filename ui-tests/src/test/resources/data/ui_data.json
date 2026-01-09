@@ -1,0 +1,11 @@
+{
+  "firstName": "Test",
+  "lastName": "User",
+  "address": "Calle Falsa 123",
+  "city": "Lima",
+  "state": "Lima",
+  "zipCode": "15001",
+  "phone": "999888777",
+  "ssn": "123-456-789",
+  "password": "Password123"
+}
